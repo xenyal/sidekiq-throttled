@@ -1,0 +1,19 @@
+lib/sidekiq/throttled/strategy.rb
+  s_b4703e46747360::t_9599c141ba3d2b 19-20,25,188,193,195-197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e19d93c331c6b84446a569dd0a5e780ae7b94122",
+  "prompts": {},
+  "sessions": {
+    "s_b4703e46747360": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b73fae9-60db-4666-8c50-a1d92f325e6f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Vincent Li <vincent.li@li.me>"
+    }
+  }
+}
